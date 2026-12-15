@@ -16,3 +16,14 @@
 
  *)Operators & Condiytional Statements (IF, ELIF, ELSE)
  
+🔗PYTHON ASSIGNMENT 3 INCLUDE:
+
+*)While Loop 
+
+*)For Loop 
+
+*)Function
+
+
+
+  *)
