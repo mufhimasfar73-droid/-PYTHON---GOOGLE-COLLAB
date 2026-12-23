@@ -24,6 +24,16 @@
 
 *)Function
 
+🔗PYTHON FUNDAMENTELS CAPSTONE PROJECT - SURVEY FEEDBACK ANALYZER INCLUDE:
 
+*)📥 Step 1: Preloaded Feedbacks (Given Data)
 
-  *)
+*)✍️ Step 2: Add More Feedbacks
+
+*)🧹 Step 3: Text Cleaning
+
+*)🔁 Step 4: Word Count Insights
+
+*)📊 Step 5: Final Summary & Insights
+
+ 
