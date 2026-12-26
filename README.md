@@ -36,4 +36,43 @@
 
 *)📊 Step 5: Final Summary & Insights
 
+🔗Python DA Assignment 1: Data Analysis using NumPy and Pandas:
+
+📌Numpy Array Operations:
+
+    📩 Step wise Instructions:  
+
+            1. Create a 1D NumPy Array
+
+            2. Inspection and Properties
+
+            3. Array Operations
+
+            4. Array Slicing and Indexing
+
+            5. Create a 2D Array
+
+            6. Inspect and Slice the 2D Array
+
+📌Pandas Series:
+
+      📩 Step wise Instructions:
+
+             1. Creating Pandas Series
+
+             2. Indexing and Slicing
+
+             3. Manipulating Series
+
  
+ 📌Pandas DataFrame:
+
+       📩 Step wise Instructions: 
+
+              1. Creating Pandas DataFrame
+
+              2. Data Exploration
+
+              3. Manipulating the DataFrame
+
+               
